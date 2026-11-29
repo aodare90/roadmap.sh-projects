@@ -1,7 +1,6 @@
-# Basic HTML Website
+# Basic HTML Website: https://roadmap.sh/projects/basic-html-website
 In this project, you are required to create a simple HTML-only website with multiple pages.\
 You are not required to style the website; you are only required to create the structure using HTML.\
-https://roadmap.sh/projects/basic-html-website
 
 ## Goal
 
