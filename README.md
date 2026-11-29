@@ -1,2 +1,2 @@
 # roadmap.sh-projects
-dev projects from roadmap.sh 
+This repository contains web development projects built following the roadmap.sh projects.
