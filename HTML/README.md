@@ -1,7 +1,7 @@
 # HTML Projects 
 
 The goal of these HTML projects is to learn semantic HTML.\
-To learn how to structure websites using proper HTML syntax.\
+To learn how to structure websites using proper HTML syntax.
 
 ## Links
 https://roadmap.sh/projects/single-page-cv <br>
