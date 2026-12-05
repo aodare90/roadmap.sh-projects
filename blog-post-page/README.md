@@ -6,7 +6,7 @@ https://roadmap.sh/projects/blog-post-page
 ## Goal
 
 -Learn how to mark up long-form content in HTML
-- Build a single blog post page that uses semantic regions 
+-Build a single blog post page that uses semantic regions 
   
 ## Requirements
 Page regions: Use <header> for the site name and primary navigation, '<main>' containing a single '<article>' for the post itself, and '<footer>' for closing content like copyright.
