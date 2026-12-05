@@ -1,24 +1,65 @@
-# Blog Post Page:
-In this project, you are required to build a single HTML page that represents one blog post.\
-Focus here on the structure that a reader, a screen reader, and a search engine will all see.\
+# Blog Post Page
+
+In this project, you are required to build a single HTML page that\
+represents one blog post.The focus is on the structure that a reader,\
+a screen reader, and a search engine will all see.
+
 https://roadmap.sh/projects/blog-post-page
 
 ## Goal
 
--Learn how to mark up long-form content in HTML\
--Build a single blog post page that uses semantic regions 
-  
+- Learn how to mark up long-form content in HTML.
+- Build a single blog post page that uses semantic regions.
+
 ## Requirements
-Page regions: Use <header> for the site name and primary navigation, '<main>' containing a single '<article>' for the post itself, and '<footer>' for closing content like copyright.
 
-One <h1> for the post title. Use '<h2>' and '<h3>' for sub-sections inside the article — do not skip levels.
+### 1. Page Regions
 
-Real text elements: Use <p> for paragraphs, '<ul>' or '<ol> 'for lists, <blockquote> (with '<cite>' for the source) for quoted text, and '<code>' or '<pre>' for any inline code or code blocks.
+- Use `<header>` for the site name and primary navigation.
+- Use `<main>` to contain the primary content.
+- Use a single `<article>` for the blog post itself.
+- Use `<footer>` for closing content, such as copyright.
 
-Emphasis with meaning: Use '<em>' for stress and '<strong>' for importance. Avoid using them just to make text italic or bold.
+### 2. Heading Hierarchy
 
-Descriptive link text on every link. No "click here" or "read more" — the link should describe where it goes.
+- Use one `<h1>` for the post title.
+- Use `<h2>` and `<h3>` for subsections inside the article.
+- Do not skip heading levels.
 
-One image inside the article wrapped in '<figure>' with a '<figcaption>'. Set a useful alt on the '<img>' and remember the caption is not a replacement for the alt text.
+### 3. Text Elements
 
-Head metadata: Set '<title>', '<meta charset>', '<meta viewport>', and a meta description summarising the post.
+- Use `<p>` for paragraphs.
+- Use `<ul>` or `<ol>` for lists.
+- Use `<blockquote>` for quoted text and `<cite>` for
+  the source title.
+- Use `<code>` for inline code.
+- Use `<pre>` with `<code>` for preformatted code blocks.
+
+### 4. Semantic Emphasis
+
+- Use `<em>` for stress emphasis.
+- Use `<strong>` for importance.
+- Avoid using these elements purely for visual styling.
+
+### 5. Descriptive Links
+
+- Use descriptive link text for every hyperlink.
+- Avoid generic phrases such as "click here" or "read more".
+- Ensure the link text describes its destination.
+
+### 6. Images and Captions
+
+- Include one image inside the article.
+- Wrap the image in a `<figure>` element.
+- Use `<figcaption>` to provide a caption.
+- Provide descriptive `alt` text on the `<img>` element.
+- Remember that a caption is not a replacement for alternative text.
+
+### 7. Head Metadata
+
+Include the following metadata inside the `<head>` element:
+
+- `<title>` — Document title.
+- `<meta charset="UTF-8">` — Character encoding.
+- `<meta name="viewport">` — Viewport configuration.
+- `<meta name="description">` — A brief summary of the post.
