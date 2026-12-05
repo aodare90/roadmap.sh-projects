@@ -5,7 +5,7 @@ https://roadmap.sh/projects/blog-post-page
 
 ## Goal
 
--Learn how to mark up long-form content in HTML
+-Learn how to mark up long-form content in HTML\
 -Build a single blog post page that uses semantic regions 
   
 ## Requirements
