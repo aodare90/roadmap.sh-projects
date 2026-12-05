@@ -1,8 +1,7 @@
 # Blog Post Page
 
-In this project, you are required to build a single HTML page that\
-represents one blog post.The focus is on the structure that a reader,\
-a screen reader, and a search engine will all see.
+In this project, you are required to build a single HTML page that represents one blog post.\
+The focus is on the structure that a reader, a screen reader, and a search engine will all see.
 
 https://roadmap.sh/projects/blog-post-page
 
